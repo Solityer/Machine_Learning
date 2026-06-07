@@ -1,0 +1,32 @@
+{
+  "python_executable": "/home/match/work/4/.venv/bin/python",
+  "python_prefix": "/home/match/work/4/.venv",
+  "argv": [
+    "main.py",
+    "--device",
+    "auto",
+    "--epochs",
+    "10",
+    "--batch_size",
+    "64",
+    "--image_size",
+    "64",
+    "--data_dir",
+    "dataset/extracted",
+    "--out_dir",
+    "outputs"
+  ],
+  "requested_device": "auto",
+  "actual_device": "cuda",
+  "torch_version": "2.11.0+cu130",
+  "torch_cuda_version": "13.0",
+  "cuda_available": true,
+  "cuda_device_name": "NVIDIA GB10",
+  "torch": {
+    "torch_version": "2.11.0+cu130",
+    "torch_cuda_version": "13.0",
+    "cuda_available": true,
+    "cuda_device_name": "NVIDIA GB10"
+  },
+  "timestamp": "2026-05-04 17:56:37"
+}

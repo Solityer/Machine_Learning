@@ -1,0 +1,109 @@
+{
+  "runtime": {
+    "python_executable": "/home/match/work/2/.venv/bin/python",
+    "python_prefix": "/home/match/work/2/.venv",
+    "script": "/home/match/work/2/main.py",
+    "argv": [
+      "main.py",
+      "--out_dir",
+      "outputs",
+      "--clean_output",
+      "--max_train_samples",
+      "3000",
+      "--max_cv_samples",
+      "1500",
+      "--k_folds",
+      "5",
+      "--rf_n_estimators",
+      "30",
+      "--rf_max_samples",
+      "5000",
+      "--smo_max_passes",
+      "5",
+      "--smo_cv_passes",
+      "3"
+    ],
+    "data_dir": "/home/match/work/2/dataset",
+    "out_dir": "/home/match/work/2/outputs",
+    "quick_test": false,
+    "timestamp": "2026-05-04 17:21:00"
+  },
+  "data_info": {
+    "data_file": "bank-additional-full.csv",
+    "original_size": 7425,
+    "deduplicated_size": 7424,
+    "n_features": 50,
+    "n_numerical": 10,
+    "n_categorical": 10,
+    "target_col": "y",
+    "class_counts": {
+      "pos": 220,
+      "neg": 7204
+    },
+    "pos_ratio": 0.0296,
+    "imbalance_ratio": 32.75,
+    "baseline_auprc": 0.0296,
+    "n_train_total": 5940,
+    "n_train_svm": 3000,
+    "n_train_rf": 5000,
+    "n_test": 1484
+  },
+  "svm": {
+    "best_params": {
+      "kernel": "rbf",
+      "C": 0.1,
+      "gamma": 0.01
+    },
+    "test_metrics": {
+      "accuracy": 0.954177897574124,
+      "precision": 0.3333333333333333,
+      "recall": 0.5454545454545454,
+      "f1": 0.41379310344827586,
+      "confusion_matrix": [
+        [
+          1392,
+          48
+        ],
+        [
+          20,
+          24
+        ]
+      ],
+      "TN": 1392,
+      "FP": 48,
+      "FN": 20,
+      "TP": 24,
+      "auprc": 0.3160288613773345,
+      "decision_threshold": -1.0504941502068714
+    }
+  },
+  "rf": {
+    "best_params": {
+      "n_estimators": 30,
+      "max_depth": 5,
+      "max_features": "log2",
+      "min_samples_split": 4
+    },
+    "test_metrics": {
+      "accuracy": 0.9703504043126685,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "confusion_matrix": [
+        [
+          1440,
+          0
+        ],
+        [
+          44,
+          0
+        ]
+      ],
+      "TN": 1440,
+      "FP": 0,
+      "FN": 44,
+      "TP": 0,
+      "auprc": 0.3685286889910842
+    }
+  }
+}

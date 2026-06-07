@@ -1,0 +1,43 @@
+======================================================================
+Experiment 3 - Formal Run Summary
+======================================================================
+
+[Runtime]
+Python: /home/match/work/3/.venv/bin/python
+Prefix: /home/match/work/3/.venv
+Command: main.py --out_dir outputs --clean_output --max_train_samples 15000 --max_search_samples 8000 --final_n_estimators 30
+Timestamp: 2026-05-04 17:22:08
+
+[Dataset]
+Selected file: heart_2020_cleaned.csv
+Raw samples: 9851
+Deduplicated samples: 9824
+Train/Test: 7860/1964
+
+[Best Params]
+{"n_estimators": 20, "max_depth": 12, "min_samples_split": 2, "min_samples_leaf": 1, "max_features": "sqrt"}
+Best OOB error: 0.164906
+Final OOB error: 0.158524
+
+[Test Metrics]
+AUPRC: 0.282291
+Accuracy: 0.854379
+Precision: 0.308642
+Recall: 0.388601
+F1: 0.344037
+TN=1603, FP=168, FN=118, TP=75
+
+[Output Files]
+results/metrics.json
+results/summary.txt
+results/oob_search_results.csv
+results/oob_search_results.json
+results/oob_best_params.json
+figures/pr_curve.png
+figures/confusion_matrix.png
+figures/oob_comparison.png
+figures/metrics_bar.png
+figures/feature_importance.png
+models/best_random_forest.pkl
+models/model_metadata.json
+======================================================================

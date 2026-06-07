@@ -1,0 +1,14 @@
+{
+  "python_executable": "/home/match/work/3/.venv/bin/python",
+  "python_prefix": "/home/match/work/3/.venv",
+  "timestamp": "2026-05-04 17:22:08",
+  "best_params": {
+    "n_estimators": 20,
+    "max_depth": 12,
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_features": "sqrt"
+  },
+  "final_n_estimators": 30,
+  "selected_file": "heart_2020_cleaned.csv"
+}

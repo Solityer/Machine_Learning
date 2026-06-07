@@ -1,0 +1,102 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 1.1923,
+    "val_loss": 0.596243,
+    "train_top1": 0.653186,
+    "val_top1": 0.8103,
+    "train_top5": 0.866092,
+    "val_top5": 0.980357,
+    "lr": 0.001
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.285592,
+    "val_loss": 0.400836,
+    "train_top1": 0.913305,
+    "val_top1": 0.87838,
+    "train_top5": 0.993123,
+    "val_top5": 0.985938,
+    "lr": 0.00097555
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.180228,
+    "val_loss": 0.587202,
+    "train_top1": 0.945535,
+    "val_top1": 0.820504,
+    "train_top5": 0.996864,
+    "val_top5": 0.982621,
+    "lr": 0.0009046
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.130983,
+    "val_loss": 0.14078,
+    "train_top1": 0.959377,
+    "val_top1": 0.955963,
+    "train_top5": 0.998307,
+    "val_top5": 0.997736,
+    "lr": 0.0007941
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.095399,
+    "val_loss": 0.142669,
+    "train_top1": 0.970567,
+    "val_top1": 0.956091,
+    "train_top5": 0.99902,
+    "val_top5": 0.998724,
+    "lr": 0.00065485
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.071886,
+    "val_loss": 0.092289,
+    "train_top1": 0.977442,
+    "val_top1": 0.972226,
+    "train_top5": 0.999394,
+    "val_top5": 0.999681,
+    "lr": 0.0005005
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.049558,
+    "val_loss": 0.123826,
+    "train_top1": 0.984589,
+    "val_top1": 0.961511,
+    "train_top5": 0.999679,
+    "val_top5": 0.999203,
+    "lr": 0.00034615
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.031076,
+    "val_loss": 0.061312,
+    "train_top1": 0.990522,
+    "val_top1": 0.982589,
+    "train_top5": 0.999875,
+    "val_top5": 0.999522,
+    "lr": 0.0002069
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.020106,
+    "val_loss": 0.055064,
+    "train_top1": 0.994673,
+    "val_top1": 0.983068,
+    "train_top5": 0.999964,
+    "val_top5": 0.999203,
+    "lr": 9.64e-05
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.014728,
+    "val_loss": 0.049873,
+    "train_top1": 0.99633,
+    "val_top1": 0.985459,
+    "train_top5": 0.999982,
+    "val_top5": 0.999522,
+    "lr": 2.545e-05
+  }
+]

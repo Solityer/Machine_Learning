@@ -1,0 +1,6 @@
+idx,n_estimators,max_depth,max_features,min_samples_split,oob_error
+0,10,5,sqrt,4,0.03078
+1,30,5,sqrt,4,0.03
+2,30,8,sqrt,4,0.0308
+3,30,,sqrt,8,0.032
+4,30,5,log2,4,0.0296

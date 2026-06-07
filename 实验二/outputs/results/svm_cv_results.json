@@ -1,0 +1,198 @@
+[
+  {
+    "combo_idx": 0,
+    "params": {
+      "kernel": "linear",
+      "C": 0.1
+    },
+    "fold_0_auprc": 0.66534,
+    "fold_1_auprc": 0.16627,
+    "fold_2_auprc": 0.33676,
+    "fold_3_auprc": 0.46272,
+    "fold_4_auprc": 0.28046,
+    "mean_auprc": 0.38231,
+    "std_auprc": 0.1707
+  },
+  {
+    "combo_idx": 1,
+    "params": {
+      "kernel": "linear",
+      "C": 1.0
+    },
+    "fold_0_auprc": 0.57613,
+    "fold_1_auprc": 0.2291,
+    "fold_2_auprc": 0.36923,
+    "fold_3_auprc": 0.20725,
+    "fold_4_auprc": 0.15893,
+    "mean_auprc": 0.30813,
+    "std_auprc": 0.15116
+  },
+  {
+    "combo_idx": 2,
+    "params": {
+      "kernel": "linear",
+      "C": 10.0
+    },
+    "fold_0_auprc": 0.65085,
+    "fold_1_auprc": 0.17305,
+    "fold_2_auprc": 0.36923,
+    "fold_3_auprc": 0.34079,
+    "fold_4_auprc": 0.03416,
+    "mean_auprc": 0.31362,
+    "std_auprc": 0.20756
+  },
+  {
+    "combo_idx": 3,
+    "params": {
+      "kernel": "rbf",
+      "C": 0.1,
+      "gamma": 0.01
+    },
+    "fold_0_auprc": 0.64972,
+    "fold_1_auprc": 0.23815,
+    "fold_2_auprc": 0.33957,
+    "fold_3_auprc": 0.53083,
+    "fold_4_auprc": 0.5265,
+    "mean_auprc": 0.45696,
+    "std_auprc": 0.14772
+  },
+  {
+    "combo_idx": 4,
+    "params": {
+      "kernel": "rbf",
+      "C": 0.1,
+      "gamma": 0.1
+    },
+    "fold_0_auprc": 0.27957,
+    "fold_1_auprc": 0.36287,
+    "fold_2_auprc": 0.29025,
+    "fold_3_auprc": 0.60436,
+    "fold_4_auprc": 0.19693,
+    "mean_auprc": 0.3468,
+    "std_auprc": 0.13912
+  },
+  {
+    "combo_idx": 5,
+    "params": {
+      "kernel": "rbf",
+      "C": 1.0,
+      "gamma": 0.01
+    },
+    "fold_0_auprc": 0.6281,
+    "fold_1_auprc": 0.23994,
+    "fold_2_auprc": 0.35261,
+    "fold_3_auprc": 0.41163,
+    "fold_4_auprc": 0.43743,
+    "mean_auprc": 0.41394,
+    "std_auprc": 0.12685
+  },
+  {
+    "combo_idx": 6,
+    "params": {
+      "kernel": "rbf",
+      "C": 1.0,
+      "gamma": 0.1
+    },
+    "fold_0_auprc": 0.2131,
+    "fold_1_auprc": 0.33725,
+    "fold_2_auprc": 0.20611,
+    "fold_3_auprc": 0.59714,
+    "fold_4_auprc": 0.15072,
+    "mean_auprc": 0.30086,
+    "std_auprc": 0.1602
+  },
+  {
+    "combo_idx": 7,
+    "params": {
+      "kernel": "rbf",
+      "C": 10.0,
+      "gamma": 0.01
+    },
+    "fold_0_auprc": 0.11509,
+    "fold_1_auprc": 0.19052,
+    "fold_2_auprc": 0.14508,
+    "fold_3_auprc": 0.57211,
+    "fold_4_auprc": 0.30005,
+    "mean_auprc": 0.26457,
+    "std_auprc": 0.1661
+  },
+  {
+    "combo_idx": 8,
+    "params": {
+      "kernel": "rbf",
+      "C": 10.0,
+      "gamma": 0.1
+    },
+    "fold_0_auprc": 0.28829,
+    "fold_1_auprc": 0.28337,
+    "fold_2_auprc": 0.16663,
+    "fold_3_auprc": 0.62871,
+    "fold_4_auprc": 0.39531,
+    "mean_auprc": 0.35246,
+    "std_auprc": 0.15593
+  },
+  {
+    "combo_idx": 9,
+    "params": {
+      "kernel": "poly",
+      "C": 0.1,
+      "gamma": 0.01,
+      "degree": 2
+    },
+    "fold_0_auprc": 0.68864,
+    "fold_1_auprc": 0.15907,
+    "fold_2_auprc": 0.33342,
+    "fold_3_auprc": 0.41592,
+    "fold_4_auprc": 0.26815,
+    "mean_auprc": 0.37304,
+    "std_auprc": 0.17877
+  },
+  {
+    "combo_idx": 10,
+    "params": {
+      "kernel": "poly",
+      "C": 1.0,
+      "gamma": 0.01,
+      "degree": 2
+    },
+    "fold_0_auprc": 0.66085,
+    "fold_1_auprc": 0.14525,
+    "fold_2_auprc": 0.31843,
+    "fold_3_auprc": 0.3429,
+    "fold_4_auprc": 0.26802,
+    "mean_auprc": 0.34709,
+    "std_auprc": 0.17104
+  },
+  {
+    "combo_idx": 11,
+    "params": {
+      "kernel": "poly",
+      "C": 1.0,
+      "gamma": 0.01,
+      "degree": 3
+    },
+    "fold_0_auprc": 0.60869,
+    "fold_1_auprc": 0.34029,
+    "fold_2_auprc": 0.34214,
+    "fold_3_auprc": 0.58162,
+    "fold_4_auprc": 0.26541,
+    "mean_auprc": 0.42763,
+    "std_auprc": 0.13982
+  },
+  {
+    "combo_idx": 12,
+    "params": {
+      "kernel": "poly",
+      "C": 10.0,
+      "gamma": 0.01,
+      "degree": 2
+    },
+    "fold_0_auprc": 0.52104,
+    "fold_1_auprc": 0.20643,
+    "fold_2_auprc": 0.21992,
+    "fold_3_auprc": 0.39094,
+    "fold_4_auprc": 0.21704,
+    "mean_auprc": 0.31107,
+    "std_auprc": 0.12535
+  }
+]

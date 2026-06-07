@@ -1,0 +1,46 @@
+{
+  "total_samples": 5169,
+  "label_distribution": {
+    "ham": 4516,
+    "spam": 653
+  },
+  "splits": {
+    "train": {
+      "n": 3618,
+      "ratio": 0.6999,
+      "label_dist": {
+        "ham": 3161,
+        "spam": 457
+      }
+    },
+    "val": {
+      "n": 774,
+      "ratio": 0.1497,
+      "label_dist": {
+        "ham": 677,
+        "spam": 97
+      }
+    },
+    "test": {
+      "n": 777,
+      "ratio": 0.1503,
+      "label_dist": {
+        "ham": 678,
+        "spam": 99
+      }
+    }
+  },
+  "text_length_stats": {
+    "count": 3618,
+    "mean": 16.06301824212272,
+    "std": 11.617875133622851,
+    "min": 0,
+    "max": 190,
+    "p50": 12,
+    "p75": 23,
+    "p90": 31,
+    "p95": 35,
+    "p99": 51,
+    "recommended_max_len": 35
+  }
+}

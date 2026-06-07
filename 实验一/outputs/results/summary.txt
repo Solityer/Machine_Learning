@@ -1,0 +1,40 @@
+=======================================================
+  实验一 - 实验结果摘要
+=======================================================
+
+【任务 A：逻辑回归 — 路面情况识别（测试集）】
+  Accuracy      : 0.7877
+  Macro-Precision: 0.7251
+  Macro-Recall  : 0.7027
+  Macro-F1      : 0.7122
+  训练轮数      : 237
+
+  Per-class F1:
+    FullOfHolesCondition: 0.6132
+    SmoothCondition: 0.8754
+    UnevenCondition: 0.6480
+
+【任务 B：高斯生成模型 — AggressiveStyle 识别（测试集）】
+  Accuracy  : 0.8817
+  Precision : 0.3736
+  Recall    : 0.0904
+  F1        : 0.1456
+  TP=34, FP=57, FN=342, TN=2940
+
+【数据集统计】
+  总样本数  : 22469
+  特征数    : 14
+  训练/验证/测试: 15727/3369/3373
+  Python    : /home/match/work/1/.venv/bin/python
+  训练轮数参数: 500
+
+【输出文件】
+  figures/taskA_loss_curve.png
+  figures/taskA_confusion_matrix.png
+  figures/taskA_metrics_bar.png
+  figures/taskB_confusion_matrix.png
+  figures/taskB_metrics_bar.png
+  results/metrics.json
+  results/summary.txt
+  models/ (本实验未保存模型文件)
+=======================================================

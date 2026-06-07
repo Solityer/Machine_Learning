@@ -1,0 +1,55 @@
+============================================================
+实验二 - 正式运行结果摘要
+============================================================
+
+【运行环境】
+Python: /home/match/work/2/.venv/bin/python
+Prefix: /home/match/work/2/.venv
+命令: main.py --out_dir outputs --clean_output --max_train_samples 3000 --max_cv_samples 1500 --k_folds 5 --rf_n_estimators 30 --rf_max_samples 5000 --smo_max_passes 5 --smo_cv_passes 3
+时间: 2026-05-04 17:21:00
+
+【数据集】
+文件: bank-additional-full.csv
+原始样本数: 7425
+去重后样本数: 7424
+训练/测试样本数: 5940/1484
+SVM 训练样本数: 3000
+RF 训练样本数: 5000
+
+【SVM】
+最佳参数: {'kernel': 'rbf', 'C': 0.1, 'gamma': 0.01}
+AUPRC: 0.3160
+Accuracy: 0.9542
+Precision: 0.3333
+Recall: 0.5455
+F1: 0.4138
+阈值: -1.0505
+
+【Random Forest】
+最佳参数: {'n_estimators': 30, 'max_depth': 5, 'max_features': 'log2', 'min_samples_split': 4}
+最佳 OOB error: 0.0296
+AUPRC: 0.3685
+Accuracy: 0.9704
+Precision: 0.0000
+Recall: 0.0000
+F1: 0.0000
+
+【输出文件】
+results/metrics.json
+results/summary.txt
+results/svm_cv_results.csv
+results/svm_cv_results.json
+results/rf_oob_results.csv
+results/rf_oob_results.json
+figures/pr_curve_svm.png
+figures/pr_curve_rf.png
+figures/confusion_matrix_svm.png
+figures/confusion_matrix_rf.png
+figures/svm_cv_comparison.png
+figures/rf_oob_comparison.png
+figures/metrics_comparison.png
+figures/training_curve_svm.png
+models/best_svm.pkl
+models/best_rf.pkl
+models/model_metadata.json
+============================================================
